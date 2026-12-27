@@ -4,6 +4,8 @@ Programa para Windows que gera os códigos de verificação em duas etapas (TOTP
 
 ![Janela do Autenticador com uma conta de exemplo](imagens/janela.png)
 
+Joga Ragnarok Online LATAM? Veja [como usar com o OTP do jogo](#ragnarok-online-latam-usar-com-o-otp-do-jogo).
+
 ## Como usar
 
 ### 1. Baixar e abrir
@@ -43,6 +45,51 @@ Feche o programa e copie a pasta `Autenticador` inteira. As contas vão junto.
 1. Feche o programa e extraia a versão nova em outro lugar.
 2. Copie a pasta `dados` da versão antiga para dentro da nova pasta `Autenticador`.
 3. Abra a nova, confira os códigos e só então apague a antiga.
+
+## Ragnarok Online LATAM: usar com o OTP do jogo
+
+O site do jogo pede o Google Authenticator, mas este programa gera os mesmos códigos a partir da mesma chave. Este projeto não tem ligação com a Gravity.
+
+A chave (seed) aparece no site no campo **Senha**, ao lado do QR code. Ela não é a senha da sua conta.
+
+### Ainda não ativei o OTP
+
+1. Entre na sua conta no [site do GnJoy](https://gnjoyamericas.com/) e clique no seu perfil.
+2. No menu da esquerda, clique em **Conexão OTP** e depois em **Solicitação de serviço OTP**.
+3. Digite o código que chegou no e-mail da conta e clique em **Verificação concluída**.
+4. Copie a chave do campo **Senha**, circulado em vermelho na imagem. Na imagem, a chave e o QR code estão cobertos de preto. No site, você verá os seus.
+
+   ![Tela "Autenticação do serviço OTP" do site, com a chave circulada em vermelho no campo Senha](imagens/ragnarok-otp-seed.png)
+
+5. No Autenticador, clique em **+ Adicionar conta**, use um nome como `Ragnarok LATAM`, cole a chave e clique em **Salvar**.
+6. Copie o código de 6 dígitos do Autenticador, cole no campo do fim da página do site e confirme.
+7. Volte a **Conexão OTP** e confira se o OTP aparece como ativo.
+
+Depois disso, o jogo pede o código do Autenticador após o login e a senha.
+
+### Já tenho o OTP ativo em outro aplicativo
+
+Para usar este programa você precisa de uma chave nova. O caminho é remover o OTP atual e ativar de novo:
+
+1. Mantenha o aplicativo antigo por perto até terminar, porque o site pode pedir um código dele.
+2. Entre na sua conta no [site do GnJoy](https://gnjoyamericas.com/), clique no seu perfil e abra **Conexão OTP**.
+3. Remova o OTP atual. Se não encontrar essa opção ou não tiver mais o aplicativo antigo, peça ajuda ao [suporte oficial](https://gravityus.freshdesk.com/support/home).
+4. Clique em **Solicitação de serviço OTP**, digite o código que chegou no e-mail e clique em **Verificação concluída**.
+5. Copie a chave nova do campo **Senha**, circulado em vermelho:
+
+   ![Tela "Autenticação do serviço OTP" do site, com a chave circulada em vermelho no campo Senha](imagens/ragnarok-otp-seed.png)
+
+6. No Autenticador, clique em **+ Adicionar conta**, cole a chave nova e clique em **Salvar**.
+7. Digite no site o código de 6 dígitos do Autenticador e confirme.
+8. Entre no jogo com o código novo. Se funcionar, apague a conta antiga do outro aplicativo.
+
+### Cuidados
+
+- Nunca mostre essa tela a ninguém nem publique uma foto dela. O QR code contém a mesma chave do campo **Senha**.
+- Se alguém viu a sua chave, remova o OTP e ative de novo para gerar outra.
+- Se o login der **Error 500 [9101]**, confira o código e use o e-mail escrito exatamente como no cadastro do OTP.
+
+Fontes: [como ativar o OTP](https://ro.gnjoyamericas.com/pt/news/notice/11), [o que é OTP](https://gravityus.freshdesk.com/en/support/solutions/articles/157000359719-what-is-otp-) e [erro 9101](https://ro.gnjoyamericas.com/en/news/notice/125), do suporte oficial.
 
 ## Segurança
 
