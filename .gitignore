@@ -1,0 +1,4 @@
+dados/
+build/
+__pycache__/
+*.zip

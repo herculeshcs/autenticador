@@ -1,0 +1,16 @@
+﻿AUTENTICADOR
+
+Para abrir: dois cliques em "Autenticador.exe".
+Deixe o Autenticador.exe junto das outras pastas; ele não funciona sozinho.
+Não precisa instalar nada. Funciona em Windows 10 ou 11 de 64 bits.
+
+Para levar a outro computador: feche o programa e copie a pasta inteira.
+As contas vão junto, no arquivo dados\contas.json.
+
+O arquivo de contas é cifrado e só o programa consegue lê-lo.
+Atenção: quem tiver a pasta inteira consegue abrir o programa e ver os códigos.
+Para impedir isso, use o botão "Senha...".
+Se você esquecer a senha, não há como recuperar as contas.
+
+Se um site recusar os códigos, confira se a data e a hora do Windows
+estão no ajuste automático.
