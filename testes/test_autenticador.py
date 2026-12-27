@@ -1,3 +1,5 @@
+# Copyright (C) 2026 Hércules (herculeshcs)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Testes sem janela. Rode com: python -m unittest discover testes"""
 import json
 import sys

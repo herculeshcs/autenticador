@@ -1,3 +1,5 @@
+# Copyright (C) 2026 Hércules (herculeshcs)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Autenticador: janela que gera códigos TOTP e guarda as contas em arquivo.
 
 As contas ficam em dados/contas.json, ao lado desta pasta, para que copiar a

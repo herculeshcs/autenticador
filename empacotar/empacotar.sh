@@ -1,4 +1,6 @@
 #!/bin/sh
+# Copyright (C) 2026 Hércules (herculeshcs)
+# SPDX-License-Identifier: GPL-3.0-or-later
 # Monta a pasta portátil para Windows em build/. Roda em Linux ou WSL.
 # Precisa de: micromamba, mingw-w64 (x86_64), python3 e zip.
 set -eu

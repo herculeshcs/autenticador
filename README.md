@@ -129,4 +129,8 @@ Para gerar o zip portátil em Linux ou WSL, com micromamba, mingw-w64 e zip: `em
 | `empacotar/` | A montagem do zip |
 | `testes/` | Testes das chaves, do arquivo de contas e da janela com várias contas |
 
-O zip inclui o Python e outras bibliotecas. As licenças delas estão em `python\licencas`.
+## Licença
+
+O código deste projeto é software livre, sob a [GNU General Public License](LICENSE), versão 3 ou posterior. Você pode usar, estudar, modificar e distribuir o programa. Se distribuir uma versão modificada, ela precisa manter a mesma licença e oferecer o código-fonte. O programa vem sem nenhuma garantia. A licença também vale para o código do release v4, publicado antes deste arquivo.
+
+O zip inclui o Python e outras bibliotecas, que continuam com as próprias licenças. Elas estão em `python\licencas`. A imagem da página do Ragnarok Online LATAM pertence aos seus donos e não faz parte desta licença.

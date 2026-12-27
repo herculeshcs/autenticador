@@ -1,3 +1,5 @@
+/* Copyright (C) 2026 Hércules (herculeshcs)
+   SPDX-License-Identifier: GPL-3.0-or-later */
 /* Abre app\autenticador.py com o Python que vem na mesma pasta. */
 #include <windows.h>
 #include <wchar.h>

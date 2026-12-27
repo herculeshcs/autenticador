@@ -1,3 +1,5 @@
+# Copyright (C) 2026 Hércules (herculeshcs)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Testes da janela com várias contas. Precisam de uma tela.
 
 Os códigos são comparados com um cálculo próprio da RFC 6238, sem o pyotp.

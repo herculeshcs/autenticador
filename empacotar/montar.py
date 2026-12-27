@@ -1,3 +1,5 @@
+# Copyright (C) 2026 Hércules (herculeshcs)
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Copia para build/Autenticador só o que o programa usa. Chamado por empacotar.sh."""
 import shutil
 from pathlib import Path
@@ -33,6 +35,7 @@ def ignorar(pasta, nomes):
 shutil.copytree(RAIZ / "app", SAIDA / "app", ignore=shutil.ignore_patterns("__pycache__"))
 shutil.copy(RAIZ / "empacotar/LEIA-ME.txt", SAIDA)
 shutil.copy(BUILD / "Autenticador.exe", SAIDA)
+shutil.copy(RAIZ / "LICENSE", SAIDA / "LICENCA.txt")
 shutil.copytree(ENV, PYTHON, ignore=ignorar)
 # No Linux, o micromamba separa os pacotes sem código nativo em "lib" minúsculo.
 for pasta in (ENV / "lib/python3.13/site-packages").iterdir():
