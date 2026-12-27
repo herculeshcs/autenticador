@@ -127,6 +127,6 @@ Para gerar o zip portátil em Linux ou WSL, com micromamba, mingw-w64 e zip: `em
 | `app/` | O programa |
 | `lancador/` | O `Autenticador.exe`, que abre o programa com o Python da pasta |
 | `empacotar/` | A montagem do zip |
-| `testes/` | Testes das chaves e do arquivo de contas |
+| `testes/` | Testes das chaves, do arquivo de contas e da janela com várias contas |
 
 O zip inclui o Python e outras bibliotecas. As licenças delas estão em `python\licencas`.
